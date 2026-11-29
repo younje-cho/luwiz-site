@@ -15,9 +15,10 @@ import os
 import re
 import shutil
 
-SRC = "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/"
+# 원본은 구글 문서다 - pull.py 가 여기로 내려받는다(2026-11-29). 비교할 때는 LUWIZ_SRC · LUWIZ_OUT 으로 바꾼다
+SRC = os.environ.get("LUWIZ_SRC", "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/")
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "blog")
+OUT = os.environ.get("LUWIZ_OUT", os.path.join(HERE, "blog"))
 SITE = "https://luwiz.co.kr"
 
 #: 파일 이름 → 주소. 새 글을 내려면 여기에 한 줄 더한다.

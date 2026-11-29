@@ -162,7 +162,10 @@ def convert(md):
 
 
 def make(name):
-    md = open(os.path.join(SRC, name + ".md"), encoding="utf-8").read()
+    p = os.path.join(SRC, name + ".md")
+    if not os.path.exists(p):                  # 발행한 글은 과거/ 에 내려받힌다(pull.py)
+        p = os.path.join(SRC, "과거", name + ".md")
+    md = open(p, encoding="utf-8").read()
     blocks = convert(md)
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, name + ".html")
