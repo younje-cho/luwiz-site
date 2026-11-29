@@ -162,9 +162,9 @@ def convert(md):
 
 
 def make(name):
-    p = os.path.join(SRC, name + ".md")
-    if not os.path.exists(p):                  # 발행한 글은 과거/ 에 내려받힌다(pull.py)
-        p = os.path.join(SRC, "과거", name + ".md")
+    p = os.path.join(SRC, "과거", name + ".md")  # 발행한 글은 과거/ 에 내려받힌다(pull.py) - 맨 위 옛 사본보다 먼저
+    if not os.path.exists(p):
+        p = os.path.join(SRC, name + ".md")
     md = open(p, encoding="utf-8").read()
     blocks = convert(md)
     os.makedirs(OUT, exist_ok=True)

@@ -47,6 +47,7 @@ SLUG = {
     "22 EBITDA와 영업현금흐름은 왜 벌어지나": "ebitda-vs-operating-cash-flow",
     "23 친구에게 빌려준 1만원은 어디에 적을까": "double-entry-bookkeeping-basics",
     "24 광고비는 몇 달 만에 돌아오나": "cac-payback-cash-gap",
+    "25 연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나": "unexplained-consolidation-adjustment",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
@@ -159,9 +160,9 @@ def main():
             shutil.copy2(os.path.join(pics, f), os.path.join(OUT, "img", f))
     posts = []
     for name, slug in SLUG.items():
-        p = SRC + name + ".md"
-        if not os.path.exists(p):              # 발행한 원고는 과거/ 로 옮겨 둔다
-            p = SRC + "과거/" + name + ".md"
+        p = SRC + "과거/" + name + ".md"       # 발행한 원고는 과거/ 에 내려받힌다 - 맨 위 옛 사본보다 먼저
+        if not os.path.exists(p):
+            p = SRC + name + ".md"
         md = io.open(p, encoding="utf-8").read()
         title = re.search(r"^# (.+)$", md, flags=re.M).group(1).strip()
         # **발행일이 있으면 그것을 쓴다** - 독자는 이 날짜를 발행일로 읽는다.

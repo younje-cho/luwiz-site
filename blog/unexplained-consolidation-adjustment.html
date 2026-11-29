@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMZVP6S2VE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // 대표님 기기는 안 센다(2026-10-08) - 주소 끝 ?me=1 로 한 번 열면 그 브라우저는 꺼지고, ?me=0 이면 다시 켜진다
+  try { var q = location.search; if (q.indexOf('me=1') >= 0) localStorage.setItem('luwiz_me', '1'); if (q.indexOf('me=0') >= 0) localStorage.removeItem('luwiz_me'); if (localStorage.getItem('luwiz_me')) window['ga-disable-G-KMZVP6S2VE'] = true; } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-KMZVP6S2VE');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주식회사 루위즈 — 연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나</title>
+<meta name="description" content="연결재무제표를 몇 해째 만들어 온 회사에서 자주 보는 장면이 있습니다. 연결 정산표 한쪽에 &#x27;연결 조정&#x27;이라는 줄이 있고, 이익잉여금 칸에 수억 원짜리 숫자가 하나 들어 있습니다. 누가 이 숫자가 무엇이냐고 물으면 담당자는 &quot;작년부터 있던 것&quot;이라고 답합니다. 작년 담">
+<meta property="og:title" content="주식회사 루위즈 — 연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나">
+<meta property="og:description" content="연결재무제표를 몇 해째 만들어 온 회사에서 자주 보는 장면이 있습니다. 연결 정산표 한쪽에 &#x27;연결 조정&#x27;이라는 줄이 있고, 이익잉여금 칸에 수억 원짜리 숫자가 하나 들어 있습니다. 누가 이 숫자가 무엇이냐고 물으면 담당자는 &quot;작년부터 있던 것&quot;이라고 답합니다. 작년 담">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://luwiz.co.kr/blog/unexplained-consolidation-adjustment.html">
+<link rel="icon" href="/logo.png">
+<meta name="author" content="조윤제">
+<link rel="alternate" type="application/rss+xml" title="루위즈 글" href="/blog/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나", "description": "연결재무제표를 몇 해째 만들어 온 회사에서 자주 보는 장면이 있습니다. 연결 정산표 한쪽에 '연결 조정'이라는 줄이 있고, 이익잉여금 칸에 수억 원짜리 숫자가 하나 들어 있습니다. 누가 이 숫자가 무엇이냐고 물으면 담당자는 \"작년부터 있던 것\"이라고 답합니다. 작년 담", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "inLanguage": "ko", "mainEntityOfPage": "https://luwiz.co.kr/blog/unexplained-consolidation-adjustment.html", "articleSection": "회계 이야기", "author": {"@type": "Person", "name": "조윤제", "jobTitle": "대표, 공인회계사", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "공인회계사"}, "worksFor": {"@type": "Organization", "name": "주식회사 루위즈", "url": "https://luwiz.co.kr"}, "sameAs": ["https://www.linkedin.com/in/younjecho"]}, "publisher": {"@type": "Organization", "name": "주식회사 루위즈", "alternateName": ["루위즈", "Luwiz"], "url": "https://luwiz.co.kr", "logo": {"@type": "ImageObject", "url": "https://luwiz.co.kr/logo.png"}, "email": "contact@luwiz.co.kr", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@luwiz.co.kr", "availableLanguage": ["ko"]}, "sameAs": ["https://www.linkedin.com/company/luwiz-kr/", "https://blog.naver.com/luwiz"]}}</script>
+<script type="application/ld+json">{"@type": "Organization", "name": "주식회사 루위즈", "alternateName": ["루위즈", "Luwiz"], "url": "https://luwiz.co.kr", "logo": {"@type": "ImageObject", "url": "https://luwiz.co.kr/logo.png"}, "email": "contact@luwiz.co.kr", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@luwiz.co.kr", "availableLanguage": ["ko"]}, "sameAs": ["https://www.linkedin.com/company/luwiz-kr/", "https://blog.naver.com/luwiz"], "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "WebSite", "name": "주식회사 루위즈", "url": "https://luwiz.co.kr/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "주식회사 루위즈"}, "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/inquiry.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="brand" href="/"><img src="/logo.png" alt="주식회사 루위즈 로고"><span>주식회사 루위즈</span></a><nav><span class="menu"><a href="/product/">제품</a><span class="sub"><a href="/product/#flow">이어지는 흐름</a><a href="/product/#close">결산</a><a href="/product/#consol">연결</a><a href="/product/#tax">세금</a><a href="/product/#fpa">관리회계</a><a href="/product/#cash">자금</a><a href="/product/#contract">계약</a><a href="/product/#hr">인사</a><a href="/product/#ir">IR</a><a href="/product/#ai">AI</a></span></span><span class="menu"><a href="/#doors">솔루션</a><span class="sub"><a href="/solution/self-bookkeeping.html">자체 기장</a><a href="/solution/consolidation-build.html">연결재무제표 구축</a></span></span><a href="/blog/">글</a><a class="btn" href="mailto:contact@luwiz.co.kr">문의하기</a></nav></div>
+  <article>
+    <h1>연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나</h1>
+    <p class="date">회계 이야기 · <time datetime="2026-11-29">2026-11-29</time></p>
+<p>연결재무제표를 몇 해째 만들어 온 회사에서 자주 보는 장면이 있습니다. 연결 정산표 한쪽에 &#x27;연결 조정&#x27;이라는 줄이 있고, 이익잉여금 칸에 수억 원짜리 숫자가 하나 들어 있습니다. 누가 이 숫자가 무엇이냐고 물으면 담당자는 &quot;작년부터 있던 것&quot;이라고 답합니다. 작년 담당자에게 물어도 같은 답이 돌아옵니다.</p>
+<p>감사인은 이 숫자를 그냥 넘기지 않습니다. 대표나 투자자가 &quot;모회사와 자회사 둘의 이익잉여금을 더하면 56억인데 연결은 왜 48.7억이냐&quot;고 물을 때도 마찬가지입니다. 이번 글에서는 이 숫자가 왜 생기고, 왜 해가 갈수록 설명하기 어려워지는지, 그리고 어떻게 하면 언제든 풀어서 보여 줄 수 있는지를 보겠습니다.</p>
+<h2>연결은 해마다 다시 하지만, 지난 조정은 한 줄로 받습니다</h2>
+<p>&#x27;연결회계, 이론보다 작성이 어렵다&#x27;에서 연결의 순서를 보았습니다. 법인마다 재무제표를 모아 더하고, 그룹 안에서 오간 것을 지우고, 투자와 자본을 상계합니다. 이 일은 해마다 처음부터 다시 합니다. 모회사와 자회사의 올해 재무제표를 모두 더하고, 투자자본상계도 자회사를 산 날의 숫자로 해마다 다시 넣습니다.</p>
+<p>문제는 지난해까지 손익을 거쳐 간 조정입니다. 작년에 지운 미실현이익, 해마다 상각한 인수 자산, 비지배지분에 나눠 준 몫은 올해 손익이 아니니 기초 이익잉여금에서 다시 맞춰 줘야 합니다. 이 금액을 해마다 근거부터 다시 계산하는 회사는 드뭅니다. 대개는 작년 정산표의 금액을 &#x27;전기 이월 연결 조정&#x27; 한 줄로 받아 적습니다.</p>
+<p>그렇게 몇 해를 이어 가면 성격이 다른 조정이 한 줄로 뭉칩니다. 3년 전의 영업권, 2년 전 내부거래에서 남은 미실현이익, 작년에 바뀐 지분율의 효과가 모두 &#x27;전기 이월 연결 조정&#x27; 한 줄에 녹아 있습니다. 담당자가 바뀌면 그 한 줄을 풀 수 있는 사람이 사라집니다.</p>
+<h2>한 줄을 풀면 이렇게 생겼습니다</h2>
+<p>예를 들어 모회사와 자회사 둘이 있는 그룹의 이익잉여금을 풀어 보면 이렇습니다.</p>
+<p>(단위: 억 원)</p>
+<table><tr><th></th><th>금액</th></tr><tr><td>모회사 이익잉여금</td><td>45.0</td></tr><tr><td>자회사 A 이익잉여금</td><td>8.0</td></tr><tr><td>자회사 B 이익잉여금</td><td>3.0</td></tr><tr><td><b>단순 합산</b></td><td><b>56.0</b></td></tr><tr><td>자회사를 사기 전에 쌓인 자회사의 이익잉여금</td><td>(4.0)</td></tr><tr><td>그룹 안에서 판 재고에 남은 이익</td><td>(1.2)</td></tr><tr><td>비지배지분의 몫</td><td>(2.1)</td></tr><tr><td><b>연결 이익잉여금</b></td><td><b>48.7</b></td></tr></table>
+<p>세 줄 모두 이유가 분명합니다.</p>
+<p>첫째 줄은 투자와 자본을 상계하면서 생깁니다. 모회사 장부에는 A를 산 값이 투자주식으로 들어 있습니다. 연결에서는 모회사와 A를 한 회사로 보니 회사가 자기 주식을 들고 있는 셈이라, 이 투자주식을 지우고 맞은편에서 A가 인수한 날 가지고 있던 자본을 함께 지웁니다. 그날 A에는 이미 이익잉여금 4억 원이 있었습니다. 그룹이 번 돈이 아니라 인수 대금을 치르고 산 것이라 이때 같이 지워집니다. A의 이익잉여금 8억 원 중 그룹이 번 것은 인수 뒤에 쌓인 4억 원뿐입니다.</p>
+<p>둘째 줄은 그룹 안에서 오간 재고입니다. 가령 모회사가 원가 8억 원짜리 물건을 자회사에 9.2억 원에 팔았고, 자회사가 기말까지 그 물건을 그룹 밖에 팔지 않았다고 해 보겠습니다. 모회사 장부에는 이익 1.2억 원이 잡히지만, 그룹을 한 회사로 보면 물건이 창고만 옮겼을 뿐 번 것이 없습니다. 그래서 이익 1.2억 원을 지우고 재고도 원가 8억 원으로 되돌립니다.</p>
+<p>셋째 줄은 비지배지분입니다. 자회사 지분을 다 갖지 않았다면, 인수 뒤 자회사가 번 이익 중 다른 주주 몫은 그룹 이익잉여금에서 떼어 비지배지분으로 따로 보여 줍니다.</p>
+<p>이렇게 풀려 있으면 누구에게든 설명할 수 있습니다. 그런데 정산표에는 7.3억 원이 &#x27;연결 조정&#x27; 한 줄로만 남아 있는 경우가 많습니다.</p>
+<h2>왜 해가 갈수록 어려워지나</h2>
+<p>세 가지가 겹칩니다.</p>
+<h3>조정마다 사는 기간이 다릅니다</h3>
+<p>사기 전 이익잉여금을 지운 것은 자회사를 파는 날까지 남습니다. 내부거래 재고의 이익은 그 재고가 그룹 밖으로 팔리는 다음 해에 풀립니다. 비지배지분의 몫은 자회사가 이익을 낼 때마다 커집니다. 성격이 다른 것을 한 줄에 섞으면 해마다 무엇이 남고 무엇이 풀렸는지 가를 수 없습니다.</p>
+<h3>엑셀이 해마다 새로 생깁니다</h3>
+<p>올해 연결 파일은 작년 파일을 복사해서 시작합니다. 작년 파일의 기초 잔액은 재작년 파일에서 붙여 넣은 값이라, 계산식이 아니라 숫자만 남아 있습니다. 세 해만 지나도 처음 계산이 어디 있는지 찾기 어렵습니다.</p>
+<h3>사람이 바뀝니다</h3>
+<p>연결은 한 해에 한 번, 길어야 분기에 한 번 하는 일이라 한 사람이 오래 맡기 어렵고, 맡았던 사람의 머릿속에만 풀이가 남습니다.</p>
+<h2>그나마 쉽게 하려면</h2>
+<p>첫째, <b>연결 조정을 성격마다 따로 둡니다.</b> 투자자본상계, 내부거래 미실현이익, 비지배지분, 환산차이를 각자 다른 줄로 둡니다. 합계가 같아도 줄이 나뉘어 있으면 해마다 무엇이 움직였는지 보입니다.</p>
+<p>둘째, <b>조정을 숫자가 아니라 전표로 남깁니다.</b> &quot;이익잉여금 (1.2억)&quot;이 아니라 &quot;2025년 4분기 모회사가 자회사 A에 판 재고 중 기말에 남은 것의 이익&quot;이라는 적요와 근거가 붙은 전표로 남깁니다. 그러면 기초 잔액은 지난 전표들의 합으로 언제든 다시 만들어집니다.</p>
+<p>셋째, <b>기초는 다시 계산해서 작년 감사본과 대 봅니다.</b> 작년 정산표의 이월 금액을 그대로 받지 말고, 지난 전표로 다시 만든 기초와 감사받은 기초가 같은지 확인합니다. 다르면 그 차이가 바로 아무도 설명하지 못하던 숫자의 정체입니다. 한 번 풀어 두면 다음 해부터는 다시 뭉치지 않습니다.</p>
+<h2>엑셀만으로는 어려운 점</h2>
+<p>아마 대부분의 회사는 엑셀로 연결재무제표를 작성하고 있을 것입니다. 엑셀은 매우 유용한 도구이고 이를 완벽히 대체할 수 있는 도구는 아직 없는 것 같습니다. 그래도 연결재무제표를 만들 때 엑셀로는 어려운 점이 셋 있습니다.</p>
+<p>첫째, 엑셀의 자유로움이 실수를 가져옵니다. 엑셀은 아무 셀에 아무 값이나 입력할 수 있습니다. 그래서 틀린 숫자를 실수로 넣는 경우가 허다합니다. 또한, 숫자가 안 맞을 경우 원인을 찾다 포기하고, 특정 셀에 차이 값을 넣어 맞추려는 유혹에 빠지기 쉽습니다.</p>
+<p>둘째, 엑셀은 시트 간 이동 및 연결이 불편합니다. 엑셀은 행과 열, 두 축으로 값을 놓습니다. 구분이 하나 더 필요하면 시트로 나눕니다. 시트가 몇 개 안 되면 괜찮습니다. 그러나 연결재무제표는 자회사마다 시트가 하나씩 생기고, 내부거래, 투자자본, PPA 등 연결 조정분개의 시트도 필요합니다. 시트를 나누면 정산표로 숫자를 끌어오기 번거롭고, 조정을 회사 시트에 섞어 시트를 줄이면 무엇이 원본이고 무엇이 조정인지 가르기 어렵습니다.</p>
+<p>셋째, 한 셀의 값이 여러 식을 물고 오는 경우, 그 추적이 어렵습니다. 특히 연결정산표가 그렇습니다. 셀은 하나인데 거기에 수많은 자회사들의 숫자가 모두 들어가 있습니다. 엑셀 기능으로 수식을 따라갈 수는 있으나 번거롭고 한눈에 보이지 않습니다.</p>
+<p>그렇다고 엑셀을 무조건 버리고 프로그램만 쓰자는 이야기는 아닙니다. 앞에서 말씀드렸듯이 엑셀의 자유로움을 대체할 수 있는 도구는 없으며, 눈으로 보고 작업을 할 수 있다는 것도 포기할 수 없는 장점입니다. 그래서 위의 단점을 보완할 수 있을 정도로 엑셀과 프로그램을 혼합하는 것이 답이라고 생각합니다.</p>
+<h2>마치며</h2>
+<p>연결재무제표의 큰 숫자를 아무도 설명하지 못하는 것은 누가 잘못 만들어서가 아니라, 지난 조정을 한 줄로 받아 적는 일이 몇 해 이어지며 풀이가 숫자 속에 묻혔기 때문입니다. 엑셀이 가진 한계도 한몫합니다.</p>
+<p>루위즈는 법인마다 받은 자료를 모아 합산부터 조정, 연결까지를 계정마다 이어지는 명세로 남기고, 연결 조정을 근거가 붙은 전표로 쌓아 두는 도구를 만들고 있습니다.</p>
+<h2>참고</h2>
+<ul><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/">IFRS 10 연결재무제표 (K-IFRS 제1110호), IFRS 재단</a></li></ul>
+  </article>
+  <hr>
+  <p class="foot">루위즈 — 연결결산 · FP&amp;A 도구를 만듭니다.
+     <a href="/">luwiz.co.kr</a> · <a href="mailto:contact@luwiz.co.kr">contact@luwiz.co.kr</a></p>
+  <p class="foot"><a href="/blog/">다른 글 보기 →</a></p>
+  <hr>
+  <footer><strong>주식회사 루위즈</strong><br>사업자등록번호 333-87-04299<br><a href="/about/">회사 소개</a><br><a href="/notice/">공고</a><br><a href="/privacy/">개인정보 처리방침</a></footer>
+</div>
+</body>
+</html>
