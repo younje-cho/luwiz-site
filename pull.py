@@ -89,6 +89,11 @@ def main():
             md = drive.files().export(fileId=f["id"], mimeType="text/markdown").execute().decode("utf-8")
             io.open(os.path.join(to, rel, f["name"] + ".md"), "w", encoding="utf-8", newline="\n").write(tidy(md, alts))
             n += 1
+            old = os.path.join(to, f["name"] + ".md")       # 발행한 글 - 원고 때 맨 위에 받은 사본은 휴지통으로
+            if rel and os.path.exists(old):
+                from send2trash import send2trash
+                send2trash(os.path.normpath(old))           # 슬래시 경로는 윈도 휴지통이 못 읽는다
+                print(f"원고 사본 휴지통: {f['name']}")
     print(f"{n}편 → {to}")
 
 
