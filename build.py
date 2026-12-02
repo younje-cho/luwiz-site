@@ -48,6 +48,7 @@ SLUG = {
     "23 친구에게 빌려준 1만원은 어디에 적을까": "double-entry-bookkeeping-basics",
     "24 광고비는 몇 달 만에 돌아오나": "cac-payback-cash-gap",
     "25 연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나": "unexplained-consolidation-adjustment",
+    "26 통장이 버틸 달 수는 어떻게 세나": "cash-runway-months",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
