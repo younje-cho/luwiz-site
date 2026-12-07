@@ -159,6 +159,8 @@ def main():
     if os.path.isdir(pics):
         os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
         for f in os.listdir(pics):
+            if f == "alt.json":                # pull.py 가 읽는 짝 - 사이트에는 안 올린다
+                continue
             shutil.copy2(os.path.join(pics, f), os.path.join(OUT, "img", f))
     posts = []
     for name, slug in SLUG.items():

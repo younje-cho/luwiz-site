@@ -372,6 +372,18 @@ def waterfall(rows, title, name, top=None, fmt="{:,}"):
     ax.set_yticks([])
     if top:
         ax.set_ylim(*top)
+    if top and top[0] > 0:                   # 축을 잘랐다 - 처음 · 끝 막대에 물결을 그어 잘린 것을 보인다
+        import numpy as np
+        lo, hi = top
+        ax.axhline(lo, color="#94a3b8", lw=.9, zorder=4)
+        amp, gap = (hi - lo) * .012, (hi - lo) * .035
+        for i in (0, len(bars_) - 1):
+            x = np.linspace(i - .36, i + .36, 60)
+            w = amp * np.sin((x - i) * 2 * np.pi / .24)
+            y0 = lo + (hi - lo) * .14
+            ax.fill_between(x, y0 + w, y0 + gap + w, color="white", zorder=5, lw=0)
+            for d in (0, gap):
+                ax.plot(x, y0 + d + w, color="#94a3b8", lw=.9, zorder=6)
     plain(ax, title)
     ax.spines["bottom"].set_visible(False)
     return save(fig, name[0])
@@ -537,8 +549,16 @@ def ebitda_cash():
                      "EBITDA 에서 영업현금흐름까지 (만 원)", ("ebitda-cash.png", "영업\n현금흐름"), top=(-2600, 1900))
 
 
+def sales_gap():
+    """28편 - 계획 매출 25,260 이 실적 21,280 이 되기까지(만 원). 가격 · 수량 · 구성."""
+    return waterfall([("계획", 25260), ("가격\n(단품 할인)", -960), ("수량\n(덜 판 개수)", -1203),
+                      ("구성\n(세트 비중 감소)", -1817)],
+                     "계획 매출에서 실적 매출까지 (만 원)", ("sales-gap.png", "실적"), top=(17000, 26600))
+
+
 ALL = [funnel_basic, funnel_gap, conv_trend, refund_lag, refund_cohort, refund_channel, funnel_split, metric_map,
-       aov_trade, product_margin, cac_ceiling, repeat_cohort, fee_creep, normal_range, ebitda_capex, ebitda_cash]
+       aov_trade, product_margin, cac_ceiling, repeat_cohort, fee_creep, normal_range, ebitda_capex, ebitda_cash,
+       sales_gap]
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

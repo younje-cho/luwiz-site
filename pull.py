@@ -12,7 +12,7 @@
 구글이 내보내는 마크다운을 원래 꼴로 되돌린다.
   - 제목 밑 '쓴 날 · 발행 · 분류' 줄 → 앞머리(---)
   - 문서에 박힌 그림(base64) → img/파일.png. 파일은 설명(alt)으로 찾는다 - 이미 발행한 HTML 과 img/ 옆 alt.json
-    새 그림은 문서에 그림 대신 글로 `![설명](img/파일.png)` 한 줄을 적는다
+    새 그림은 문서에 박고 img/alt.json 에 설명: 파일 한 줄을 더한다(글로 `![설명](img/파일.png)` 한 줄도 된다)
 """
 import io
 import json
@@ -39,12 +39,15 @@ def alt_map():
         if f.endswith(".html"):
             for src, alt in re.findall(r'<img src="/blog/img/([^"]+)" alt="([^"]*)"', io.open(os.path.join(d, f), encoding="utf-8").read()):
                 m[alt.replace("&amp;", "&").replace("&quot;", '"')] = src
+    j = os.path.join(OBS, "img", "alt.json")   # 아직 발행 안 한 글의 박힌 그림 - 설명: 파일
+    if os.path.exists(j):
+        m.update(json.load(io.open(j, encoding="utf-8")))
     return m
 
 
 def tidy(md, alts):
     md = md.replace("\r\n", "\n")
-    md = re.sub(r"^\[image\d+\]: <data:[^>]*>\s*$", "", md, flags=re.M)     # 박힌 그림 본체
+    md = re.sub(r"^\[image\d+\]: <data:[^>]*>.*$", "", md, flags=re.M)      # 박힌 그림 본체(뒤에 "제목"이 붙기도 한다)
     md = re.sub(r"\\([!-/:-@\[-`{-~])", r"\1", md)                # 구글이 붙인 \* \_ \~ … (글로 적은 그림 줄도 여기서 풀린다)
     md = re.sub(r"^(#+ )\*\*(.+?)\*\*\s*$", r"\1\2", md, flags=re.M)         # 제목 줄 전체 굵게는 뗀다
 
@@ -123,7 +126,7 @@ def done(name):
 
 def demo():
     a = {"모양": "x.png"}
-    t = tidy("# 제목\n\n쓴 날: 2026-10-02  \n분류: 회계 이야기\n\n본문\n\n* 하나\n\n* 둘\n\n![모양][image1]\n\n[image1]: <data:image/png;base64,AAA>\n", a)
+    t = tidy("# 제목\n\n쓴 날: 2026-10-02  \n분류: 회계 이야기\n\n본문\n\n* 하나\n\n* 둘\n\n![모양][image1]\n\n[image1]: <data:image/png;base64,AAA> \"모양\"\n", a)
     assert t.startswith("---\n쓴 날: 2026-10-02\n분류: 회계 이야기\n---\n# 제목\n"), t
     assert "* 하나\n* 둘\n" in t and "![모양](img/x.png)" in t and "data:" not in t, t
     assert "![새 그림](img/y.png)" in tidy("# 제목\n\n!\\[새 그림\\]\\(img/y.png\\)\n", a)
