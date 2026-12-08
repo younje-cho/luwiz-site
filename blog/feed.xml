@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
   <title>루위즈 글</title><link>https://luwiz.co.kr/blog/</link><description>연결결산, 월 마감, FP&amp;A에 대해 쓴 글</description><language>ko</language>
+  <item><title>계획보다 덜 벌었을 때 이유를 셋으로 나누어 보기</title><link>https://luwiz.co.kr/blog/sales-variance-three-ways.html</link><guid>https://luwiz.co.kr/blog/sales-variance-three-ways.html</guid><category>숫자로 보는 사업</category><pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate></item>
   <item><title>내부거래는 왜 양쪽 장부가 안 맞나</title><link>https://luwiz.co.kr/blog/intercompany-mismatch.html</link><guid>https://luwiz.co.kr/blog/intercompany-mismatch.html</guid><category>회계 이야기</category><pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate></item>
   <item><title>통장이 버틸 달 수는 어떻게 세나</title><link>https://luwiz.co.kr/blog/cash-runway-months.html</link><guid>https://luwiz.co.kr/blog/cash-runway-months.html</guid><category>숫자로 보는 사업</category><pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate></item>
   <item><title>연결재무제표의 큰 숫자는 왜 아무도 설명하지 못하나</title><link>https://luwiz.co.kr/blog/unexplained-consolidation-adjustment.html</link><guid>https://luwiz.co.kr/blog/unexplained-consolidation-adjustment.html</guid><category>회계 이야기</category><pubDate>Sun, 29 Nov 2026 09:00:00 +0900</pubDate></item>
