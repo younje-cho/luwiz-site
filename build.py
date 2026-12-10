@@ -51,6 +51,7 @@ SLUG = {
     "26 통장이 버틸 달 수는 어떻게 세나": "cash-runway-months",
     "27 내부거래는 왜 양쪽 장부가 안 맞나": "intercompany-mismatch",
     "28 계획보다 덜 벌었을 때 이유를 셋으로 나누어 보기": "sales-variance-three-ways",
+    "29 해외 자회사의 환산차이는 어디서 쌓이나": "fx-translation-difference",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례

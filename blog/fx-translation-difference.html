@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMZVP6S2VE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // 대표님 기기는 안 센다(2026-10-08) - 주소 끝 ?me=1 로 한 번 열면 그 브라우저는 꺼지고, ?me=0 이면 다시 켜진다
+  try { var q = location.search; if (q.indexOf('me=1') >= 0) localStorage.setItem('luwiz_me', '1'); if (q.indexOf('me=0') >= 0) localStorage.removeItem('luwiz_me'); if (localStorage.getItem('luwiz_me')) window['ga-disable-G-KMZVP6S2VE'] = true; } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-KMZVP6S2VE');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주식회사 루위즈 — 해외 자회사의 환산차이는 어디서 쌓이나</title>
+<meta name="description" content="해외 자회사를 둔 회사의 연결재무제표를 보면 자본 아래쪽에 &#x27;해외사업환산손익&#x27;이나 &#x27;환산차이&#x27;라는 줄이 있습니다. 해마다 금액이 바뀌는데, 손익계산서에는 나오지 않고 자본에만 쌓입니다. 이 숫자가 무엇이냐고 물으면 &quot;환율 때문&quot;이라는 답이 돌아오는데, 그 말만으로는 왜">
+<meta property="og:title" content="주식회사 루위즈 — 해외 자회사의 환산차이는 어디서 쌓이나">
+<meta property="og:description" content="해외 자회사를 둔 회사의 연결재무제표를 보면 자본 아래쪽에 &#x27;해외사업환산손익&#x27;이나 &#x27;환산차이&#x27;라는 줄이 있습니다. 해마다 금액이 바뀌는데, 손익계산서에는 나오지 않고 자본에만 쌓입니다. 이 숫자가 무엇이냐고 물으면 &quot;환율 때문&quot;이라는 답이 돌아오는데, 그 말만으로는 왜">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://luwiz.co.kr/blog/fx-translation-difference.html">
+<link rel="icon" href="/logo.png">
+<meta name="author" content="조윤제">
+<link rel="alternate" type="application/rss+xml" title="루위즈 글" href="/blog/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "해외 자회사의 환산차이는 어디서 쌓이나", "description": "해외 자회사를 둔 회사의 연결재무제표를 보면 자본 아래쪽에 '해외사업환산손익'이나 '환산차이'라는 줄이 있습니다. 해마다 금액이 바뀌는데, 손익계산서에는 나오지 않고 자본에만 쌓입니다. 이 숫자가 무엇이냐고 물으면 \"환율 때문\"이라는 답이 돌아오는데, 그 말만으로는 왜", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "ko", "mainEntityOfPage": "https://luwiz.co.kr/blog/fx-translation-difference.html", "articleSection": "회계 이야기", "author": {"@type": "Person", "name": "조윤제", "jobTitle": "대표, 공인회계사", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "공인회계사"}, "worksFor": {"@type": "Organization", "name": "주식회사 루위즈", "url": "https://luwiz.co.kr"}, "sameAs": ["https://www.linkedin.com/in/younjecho"]}, "publisher": {"@type": "Organization", "name": "주식회사 루위즈", "alternateName": ["루위즈", "Luwiz"], "url": "https://luwiz.co.kr", "logo": {"@type": "ImageObject", "url": "https://luwiz.co.kr/logo.png"}, "email": "contact@luwiz.co.kr", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@luwiz.co.kr", "availableLanguage": ["ko"]}, "sameAs": ["https://www.linkedin.com/company/luwiz-kr/", "https://blog.naver.com/luwiz"]}}</script>
+<script type="application/ld+json">{"@type": "Organization", "name": "주식회사 루위즈", "alternateName": ["루위즈", "Luwiz"], "url": "https://luwiz.co.kr", "logo": {"@type": "ImageObject", "url": "https://luwiz.co.kr/logo.png"}, "email": "contact@luwiz.co.kr", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@luwiz.co.kr", "availableLanguage": ["ko"]}, "sameAs": ["https://www.linkedin.com/company/luwiz-kr/", "https://blog.naver.com/luwiz"], "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "WebSite", "name": "주식회사 루위즈", "url": "https://luwiz.co.kr/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "주식회사 루위즈"}, "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/inquiry.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="brand" href="/"><img src="/logo.png" alt="주식회사 루위즈 로고"><span>주식회사 루위즈</span></a><nav><span class="menu"><a href="/product/">제품</a><span class="sub"><a href="/product/#flow">이어지는 흐름</a><a href="/product/#close">결산</a><a href="/product/#consol">연결</a><a href="/product/#tax">세금</a><a href="/product/#fpa">관리회계</a><a href="/product/#cash">자금</a><a href="/product/#contract">계약</a><a href="/product/#hr">인사</a><a href="/product/#ir">IR</a><a href="/product/#ai">AI</a></span></span><span class="menu"><a href="/#doors">솔루션</a><span class="sub"><a href="/solution/self-bookkeeping.html">자체 기장</a><a href="/solution/consolidation-build.html">연결재무제표 구축</a></span></span><a href="/blog/">글</a><a class="btn" href="mailto:contact@luwiz.co.kr">문의하기</a></nav></div>
+  <article>
+    <h1>해외 자회사의 환산차이는 어디서 쌓이나</h1>
+    <p class="date">회계 이야기 · <time datetime="2026-12-11">2026-12-11</time></p>
+<p>해외 자회사를 둔 회사의 연결재무제표를 보면 자본 아래쪽에 &#x27;해외사업환산손익&#x27;이나 &#x27;환산차이&#x27;라는 줄이 있습니다. 해마다 금액이 바뀌는데, 손익계산서에는 나오지 않고 자본에만 쌓입니다. 이 숫자가 무엇이냐고 물으면 &quot;환율 때문&quot;이라는 답이 돌아오는데, 그 말만으로는 왜 하필 자본에, 왜 그만큼 쌓였는지가 설명되지 않습니다.</p>
+<p>이번 글에서는 미국 자회사 하나로, 달러 재무제표를 원화로 바꿀 때 어디서 이 숫자가 생기는지를 보겠습니다.</p>
+<h2>세 가지 환율로 바꿉니다</h2>
+<p>달러로 된 재무제표를 원화로 바꿀 때는 한 환율만 쓰지 않습니다. 줄마다 쓰는 환율이 다릅니다.</p>
+<table><tr><th>무엇을</th><th>어떤 환율로</th><th>왜</th></tr><tr><td>자산과 부채</td><td>기말 환율</td><td>지금 이 순간의 값이라서</td></tr><tr><td>수익과 비용</td><td>평균 환율</td><td>1년 동안 조금씩 생긴 것이라서</td></tr><tr><td>자본금</td><td>처음 넣은 날의 환율</td><td>그날 넣은 원화가 정해져 있어서</td></tr></table>
+<p>한 장의 재무상태표를 세 가지 환율로 바꾸니, 다 바꾸고 나면 차변과 대변이 맞지 않습니다. 그 맞지 않는 만큼이 환산차이입니다.</p>
+<h2>숫자로 따라가 보면</h2>
+<p>한국 모회사가 미국에 자회사를 세우면서 100만 달러를 넣었습니다. 그날 환율이 1,100원이었으니 원화로 11억 원을 넣은 셈입니다. 자회사는 첫해에 20만 달러를 벌었고, 그해 평균 환율은 1,350원, 연말 환율은 1,450원이었습니다.</p>
+<table><tr><th></th><th style="text-align:right">달러</th><th style="text-align:right">환율</th><th style="text-align:right">원화</th></tr><tr><td>자본금</td><td style="text-align:right">1,000,000</td><td style="text-align:right">1,100</td><td style="text-align:right">11.0억</td></tr><tr><td>첫해 순이익</td><td style="text-align:right">200,000</td><td style="text-align:right">1,350</td><td style="text-align:right">2.7억</td></tr><tr><td><b>자본금과 이익을 따로 바꾼 합</b></td><td style="text-align:right"></td><td style="text-align:right"></td><td style="text-align:right"><b>13.7억</b></td></tr><tr><td>연말 순자산</td><td style="text-align:right">1,200,000</td><td style="text-align:right">1,450</td><td style="text-align:right">17.4억</td></tr><tr><td><b>환산차이</b></td><td style="text-align:right"></td><td style="text-align:right"></td><td style="text-align:right"><b>3.7억</b></td></tr></table>
+<p>연말에 자회사가 가진 것에서 갚을 것을 뺀 순자산은 120만 달러이고, 이것을 연말 환율로 바꾸면 17.4억 원입니다. 그런데 그 순자산을 이룬 자본금과 이익을 각자의 환율로 바꿔 더하면 13.7억 원뿐입니다. 남는 3.7억 원은 자회사가 무엇을 해서 번 것이 아니라, <b>원화가 약해져서 달러로 가진 순자산의 원화 값이 오른 것</b>입니다.</p>
+<h2>왜 손익이 아니라 자본에 쌓이나</h2>
+<p>3.7억 원은 실제로 들어온 돈이 아닙니다. 자회사는 여전히 달러로 장사하고 있고, 그 달러를 원화로 바꾼 적도 없습니다. 내년에 환율이 1,300원으로 내려가면 이 숫자는 절반 넘게 사라집니다.</p>
+<p>이렇게 오르내리기만 하고 아직 손에 쥐지 않은 것을 해마다 손익에 넣으면, 본업과 상관없이 이익이 환율 따라 출렁입니다. 그래서 회계기준은 이것을 손익이 아니라 자본(기타포괄손익)에 쌓아 두라고 합니다. 그리고 <b>자회사를 팔거나 청산하는 날</b>, 그동안 쌓인 환산차이를 한꺼번에 손익으로 옮깁니다. 그날 비로소 환율 덕을 보거나 손해를 본 것이 실제로 정해지기 때문입니다.</p>
+<h2>해마다 어디서 쌓이나</h2>
+<p>첫해가 지나면 환산차이는 두 군데서 늘어납니다.</p>
+<p><b>기초 순자산에서.</b> 작년 말 17.4억 원으로 잡혀 있던 순자산이 올해 말에는 올해 말 환율로 잡힙니다. 환율이 1,450원에서 1,500원으로 오르면, 120만 달러에 50원씩 6,000만 원이 더 쌓입니다. 자회사가 커질수록 같은 환율 변동에도 쌓이는 금액이 커집니다.</p>
+<p><b>올해 이익에서.</b> 올해 번 이익은 평균 환율로 바꿨는데 연말 순자산은 연말 환율로 바꾸니, 평균과 연말의 차이만큼이 또 쌓입니다. 환율이 연중 꾸준히 오른 해라면 이쪽도 늘어납니다.</p>
+<p>자회사가 배당을 보내면 그 배당은 보낸 날의 환율로 빠지니, 여기서도 조금씩 어긋남이 생깁니다.</p>
+<h2>그래서 이렇게 봅니다</h2>
+<h3>첫째, 환산차이를 두 갈래로 나눠 봅니다</h3>
+<p>기초 순자산에서 생긴 것과 올해 이익에서 생긴 것을 따로 계산해 두면, 해마다 왜 그만큼 늘었는지가 한 줄씩 설명됩니다.</p>
+<h3>둘째, 환산차이로 손익을 다시 맞춰 봅니다</h3>
+<p>그 해 환산차이가 &#x27;기초 순자산 × 환율 변동&#x27;과 &#x27;이익 × (연말 환율 − 평균 환율)&#x27;의 합에서 크게 벗어나면, 어딘가에 잘못 넣은 환율이 있다는 신호입니다.</p>
+<h2>마치며</h2>
+<p>환산차이는 해외 자회사가 번 돈이 아니라, 원화로 바꾸는 순간의 환율이 줄마다 달라서 생기는 틈입니다. 그 틈은 자본에 조용히 쌓여 있다가 자회사를 파는 날 손익으로 넘어옵니다. 어디서 쌓였는지 두 갈래로 나눠 두면 해마다 설명할 수 있습니다.</p>
+<p>루위즈는 법인마다 받은 장부를 모아 줄마다 맞는 환율로 바꾸고, 환산차이가 어디서 쌓였는지를 매달 자동으로 갈라 보여 주는 도구를 만들고 있습니다.</p>
+<h2>참고</h2>
+<ul><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/">IAS 21 환율변동효과 (K-IFRS 제1021호), IFRS 재단</a></li><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-10-consolidated-financial-statements/">IFRS 10 연결재무제표 (K-IFRS 제1110호), IFRS 재단</a></li></ul>
+  </article>
+  <hr>
+  <p class="foot">루위즈 — 연결결산 · FP&amp;A 도구를 만듭니다.
+     <a href="/">luwiz.co.kr</a> · <a href="mailto:contact@luwiz.co.kr">contact@luwiz.co.kr</a></p>
+  <p class="foot"><a href="/blog/">다른 글 보기 →</a></p>
+  <hr>
+  <footer><strong>주식회사 루위즈</strong><br>사업자등록번호 333-87-04299<br><a href="/about/">회사 소개</a><br><a href="/notice/">공고</a><br><a href="/privacy/">개인정보 처리방침</a></footer>
+</div>
+</body>
+</html>
