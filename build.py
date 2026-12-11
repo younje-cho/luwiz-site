@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""옵시디언 원고 → 홈페이지 블로그 (`blog/`).
+"""원고(drafts/) → 홈페이지 블로그 (`blog/`).
 
     py build.py
 
-원고 한 벌만 둔다 - 옵시디언에 쓰고 여기서 뽑는다. 빌드 도구도 의존성도 없다.
+원고 한 벌만 둔다 - 구글 문서에 쓰고 pull.py 가 drafts/ 로 받아 여기서 뽑는다. 빌드 도구도 의존성도 없다.
 `slug` 에 없는 파일은 안 뽑는다(초안이 홈페이지에 새지 않게).
 
 네이버에 붙여 넣을 판은 다른 곳에서 만든다 - 거기는 서식이 살아야 해서 모양이 다르다.
@@ -16,7 +16,7 @@ import re
 import shutil
 
 # 원본은 구글 문서다 - pull.py 가 여기로 내려받는다(2026-11-29). 비교할 때는 LUWIZ_SRC · LUWIZ_OUT 으로 바꾼다
-SRC = os.environ.get("LUWIZ_SRC", "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/")
+SRC = os.environ.get("LUWIZ_SRC", os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", ""))
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("LUWIZ_OUT", os.path.join(HERE, "blog"))
 SITE = "https://luwiz.co.kr"
@@ -114,7 +114,7 @@ def body_of(md):
         elif ln.startswith("!["):                      # ![설명](주소) - 그래프
             m = re.match(r"!\[(.*?)\]\((.+?)\)", ln)
             src = m.group(2)
-            if not src.startswith(("/", "http")):      # 원고는 옵시디언 상대 경로
+            if not src.startswith(("/", "http")):      # 원고는 drafts/ 상대 경로
                 src = "/blog/img/" + os.path.basename(src)
             out.append(f'<figure><img src="{src}" alt="{inline(m.group(1))}">'
                        f'<figcaption>{inline(m.group(1))}</figcaption></figure>')

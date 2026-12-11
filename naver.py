@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""옵시디언 원고 → 네이버 블로그에 붙여 넣을 HTML.
+"""원고(drafts/) → 네이버 블로그에 붙여 넣을 HTML.
 
     py naver.py "04 AI는 정리된 숫자에서 시작한다"
     py naver.py --all
@@ -16,7 +16,7 @@ import os
 import re
 import sys
 
-SRC = "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/"
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "")
 OUT = "C:/Users/Lenovo/Downloads/회사/Luwiz/08_영업 참고자료/블로그 붙여넣기/"
 
 HEAD = ("<!doctype html><meta charset=utf-8><title>%s</title><style>"

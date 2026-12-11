@@ -4,7 +4,7 @@
     py charts.py          전부 다시 그린다
     py charts.py --check  스스로 검사
 
-원고(옵시디언)와 숫자가 **두 곳에 있다.** 글의 표를 고치면 여기도 고친다 -
+원고(구글 문서)와 숫자가 **두 곳에 있다.** 글의 표를 고치면 여기도 고친다 -
 한쪽만 고치면 그래프와 표가 어긋난다. 글마다 함수 하나.
 네이버에 올릴 때는 PNG 를 손으로 올린다(HTML 붙여넣기로는 안 들어간다).
 """
@@ -17,9 +17,9 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib import font_manager
 
-#: 그림은 **원고 옆**에 둔다 - 옵시디언에서도 보여야 글을 쓰면서 확인한다.
+#: 그림은 **원고 사본 옆**(drafts/img)에 둔다 - build.py 가 여기서 blog/img 로 옮긴다.
 #: 홈페이지 쪽 `blog/img/` 로는 `build.py` 가 옮긴다.
-OUT = "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/img"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "img")
 INK, GREY, HOT = "#1f2937", "#cbd5e1", "#2563eb"
 
 for f in ("Malgun Gothic", "맑은 고딕", "NanumGothic", "Gulim"):

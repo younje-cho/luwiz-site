@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-"""구글 문서 원고 → build.py 가 읽는 옵시디언 폴더.
+"""구글 문서 원고 → build.py 가 읽는 drafts/ 폴더.
 
-    py pull.py              내려받아 옵시디언 원고 폴더를 덮는다
+    py pull.py              내려받아 drafts/ 를 덮는다
     py pull.py --to DIR     DIR 에 내려받는다(비교용)
     py pull.py --done "NN 제목"   발행한 글 - 문서에 '발행: 오늘' 을 넣고 원고/ → 발행/
 
 원고 원본은 구글 드라이브 '루위즈 블로그'다(2026-11-29 대표님 - 옵시디언과 구글 문서 두 곳이 귀찮다).
   발행/  → 과거/      원고/ → 맨 위      글감/ 은 안 받는다
-옵시디언 폴더는 이제 사본이다. 거기서 고치면 다음 pull 에 덮인다.
+drafts/ 는 사본이다(git 에 안 올린다, 2026-12-12 옵시디언에서 옮김). 거기서 고치면 다음 pull 에 덮인다.
 
 구글이 내보내는 마크다운을 원래 꼴로 되돌린다.
   - 제목 밑 '쓴 날 · 발행 · 분류' 줄 → 앞머리(---)
@@ -24,7 +24,7 @@ from google.oauth2 import service_account
 from googleapiclient.discovery import build as gbuild
 
 KEY = r"C:\Users\Lenovo\.secrets\luwiz-docs-1673d9ff74e2.json"
-OBS = "C:/Users/Lenovo/Documents/Obsidian/Younje/1. Project/루위즈/마케팅/글/"
+OBS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "drafts", "")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = "루위즈 블로그"
 WHERE = {"발행": "과거/", "원고": ""}
