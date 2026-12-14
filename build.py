@@ -52,10 +52,11 @@ SLUG = {
     "27 내부거래는 왜 양쪽 장부가 안 맞나": "intercompany-mismatch",
     "28 계획보다 덜 벌었을 때 이유를 셋으로 나누어 보기": "sales-variance-three-ways",
     "29 해외 자회사의 환산차이는 어디서 쌓이나": "fx-translation-difference",
+    "30 투자자가 실사 첫날 요청하는 자료 18가지": "due-diligence-first-day-list",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
-CATS = ["회계 이야기", "숫자로 보는 사업"]
+CATS = ["회계 이야기", "숫자로 보는 사업", "투자 유치"]
 
 GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMZVP6S2VE"></script>
 <script>
