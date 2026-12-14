@@ -90,6 +90,7 @@ def main():
         os.makedirs(os.path.join(to, rel), exist_ok=True)
         for f in q(f"'{fid}' in parents and mimeType='application/vnd.google-apps.document' and trashed=false"):
             md = drive.files().export(fileId=f["id"], mimeType="text/markdown").execute().decode("utf-8")
+            f["name"] = f["name"].replace("/", "_")         # 'LTV/CAC' 처럼 / 가 든 제목은 파일 이름이 못 된다
             io.open(os.path.join(to, rel, f["name"] + ".md"), "w", encoding="utf-8", newline="\n").write(tidy(md, alts))
             n += 1
             old = os.path.join(to, f["name"] + ".md")       # 발행한 글 - 원고 때 맨 위에 받은 사본은 휴지통으로
