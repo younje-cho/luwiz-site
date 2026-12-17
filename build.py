@@ -53,6 +53,7 @@ SLUG = {
     "28 계획보다 덜 벌었을 때 이유를 셋으로 나누어 보기": "sales-variance-three-ways",
     "29 해외 자회사의 환산차이는 어디서 쌓이나": "fx-translation-difference",
     "30 투자자가 실사 첫날 요청하는 자료 18가지": "due-diligence-first-day-list",
+    "31 대표 가지급금은 세금도 붙고 투자도 막는다": "ceo-loan-tax-and-investment",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
