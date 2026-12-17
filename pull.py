@@ -47,6 +47,7 @@ def alt_map():
 
 def tidy(md, alts):
     md = md.replace("\r\n", "\n")
+    md = re.split(r"^#+ 링크드인", md, 1, flags=re.M)[0]                        # 맨 끝 링크드인 글 칸은 홈페이지에 안 싣는다
     md = re.sub(r"^\[image\d+\]: <data:[^>]*>.*$", "", md, flags=re.M)      # 박힌 그림 본체(뒤에 "제목"이 붙기도 한다)
     md = re.sub(r"\\([!-/:-@\[-`{-~])", r"\1", md)                # 구글이 붙인 \* \_ \~ … (글로 적은 그림 줄도 여기서 풀린다)
     md = re.sub(r"^(#+ )\*\*(.+?)\*\*\s*$", r"\1\2", md, flags=re.M)         # 제목 줄 전체 굵게는 뗀다
@@ -131,6 +132,7 @@ def demo():
     assert t.startswith("---\n쓴 날: 2026-10-02\n분류: 회계 이야기\n---\n# 제목\n"), t
     assert "* 하나\n* 둘\n" in t and "![모양](img/x.png)" in t and "data:" not in t, t
     assert "![새 그림](img/y.png)" in tidy("# 제목\n\n!\\[새 그림\\]\\(img/y.png\\)\n", a)
+    assert "링크드인" not in tidy("# 제목\n\n본문\n\n## 링크드인 글\n\n짧은 글\n", a)
     print("ok")
 
 
