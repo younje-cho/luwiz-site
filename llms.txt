@@ -19,6 +19,7 @@
 - [주식회사 루위즈 — 부가세 대사: 장부, 홈택스, 신고서 비교](https://luwiz.co.kr/product/vat-reconciliation.html): 장부, 홈택스 자료, 부가세 신고서를 나란히 놓고 매출세액과 매입세액이 어디서 다른지 보여 줍니다. 분기 말에 몰아서 맞추지 않고 매달 봅니다.
 
 ## 글
+- [RCPS를 받았는데 왜 자본잠식인가](https://luwiz.co.kr/blog/rcps-capital-impairment.html)
 - [대표 가지급금은 세금도 붙고 투자도 막는다](https://luwiz.co.kr/blog/ceo-loan-tax-and-investment.html)
 - [투자자가 실사 첫날 요청하는 자료 18가지](https://luwiz.co.kr/blog/due-diligence-first-day-list.html)
 - [해외 자회사의 환산차이는 어디서 쌓이나](https://luwiz.co.kr/blog/fx-translation-difference.html)
