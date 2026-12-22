@@ -55,6 +55,7 @@ SLUG = {
     "30 투자자가 실사 첫날 요청하는 자료 18가지": "due-diligence-first-day-list",
     "31 대표 가지급금은 세금도 붙고 투자도 막는다": "ceo-loan-tax-and-investment",
     "32 RCPS를 받았는데 왜 자본잠식인가": "rcps-capital-impairment",
+    "33 통장의 30억 원이 다 회사 몫은 아니다": "assets-liabilities-equity",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
