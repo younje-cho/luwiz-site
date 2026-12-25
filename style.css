@@ -204,3 +204,9 @@ dialog.ask::backdrop{background:rgba(15,29,46,.45)}
 .split li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
 .split + p{margin-top:20px}
 @media (max-width:700px){.split{grid-template-columns:1fr}}
+
+.list .more summary{list-style:none;cursor:pointer;padding:13px 0;font-size:15px;font-weight:600;color:var(--gold)}
+.list .more summary::-webkit-details-marker{display:none}
+.list .more summary::after{content:" +"}
+.list .more[open] summary{display:none}
+.list .more ol{border-top:0}

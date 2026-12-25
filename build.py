@@ -225,11 +225,14 @@ def main():
 
     items = ""
     for k in CATS + sorted({p[3] for p in posts} - set(CATS)):
-        rows = "\n".join(
+        rows = [
             f'      <li><a href="/blog/{s}.html">{html.escape(t)}<span class="d">{d}</span></a></li>'
-            for t, s, d, c in reversed(posts) if c == k)
+            for t, s, d, c in reversed(posts) if c == k]
         if rows:
-            items += f'    <h2>{html.escape(k)}</h2>\n    <ol>\n{rows}\n    </ol>\n'
+            # 갈래마다 새 글 3편만 보이고 나머지는 더보기(details - 스크립트 없이, 검색 엔진은 링크를 다 읽는다)
+            top, rest = "\n".join(rows[:3]), "\n".join(rows[3:])
+            more = f'    <details class="more">\n      <summary>더보기 ({len(rows) - 3})</summary>\n    <ol>\n{rest}\n    </ol>\n    </details>\n' if rest else ''
+            items += f'    <h2>{html.escape(k)}</h2>\n    <ol>\n{top}\n    </ol>\n{more}'
     idx = f"""<!doctype html>
 <html lang="ko">
 <head>
