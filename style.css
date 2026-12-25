@@ -195,3 +195,12 @@ dialog.ask::backdrop{background:rgba(15,29,46,.45)}
 .ask .kakao{display:block;text-align:center;text-decoration:none;font-weight:600;font-size:16px;line-height:1;padding:15px 0;border-radius:10px;background:#fee500;color:#191919}
 .ask .kakao:hover{background:#f5dc00}
 .ask .or{font-size:13.5px;color:var(--muted);text-align:center;margin:14px 0 16px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.split > div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px}
+.split b{display:block;font-size:18px;color:var(--navy);margin-bottom:10px;letter-spacing:-.015em}
+.split ul{list-style:none;margin:0;padding:0}
+.split li{position:relative;padding:5px 0 5px 22px;font-size:16px;color:var(--ink);word-break:keep-all}
+.split li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.split + p{margin-top:20px}
+@media (max-width:700px){.split{grid-template-columns:1fr}}

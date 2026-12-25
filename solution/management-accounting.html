@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KMZVP6S2VE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // 대표님 기기는 안 센다(2026-10-08) - 주소 끝 ?me=1 로 한 번 열면 그 브라우저는 꺼지고, ?me=0 이면 다시 켜진다
+  try { var q = location.search; if (q.indexOf('me=1') >= 0) localStorage.setItem('luwiz_me', '1'); if (q.indexOf('me=0') >= 0) localStorage.removeItem('luwiz_me'); if (localStorage.getItem('luwiz_me')) window['ga-disable-G-KMZVP6S2VE'] = true; } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-KMZVP6S2VE');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주식회사 루위즈 — 관리회계: 사업부별 손익과 예산 대비 실적을 달마다 보고합니다</title>
+<meta name="description" content="사업부별, 제품별 손익과 예산 대비 실적을 재무 전문가가 회사 방식대로 짜고 달마다 보고합니다. 보고 숫자가 결산과 같은 장부에서 나옵니다.">
+<meta property="og:title" content="주식회사 루위즈 — 관리회계: 사업부별 손익과 예산 대비 실적을 달마다 보고합니다">
+<meta property="og:description" content="사업부별, 제품별 손익과 예산 대비 실적을 회사 방식대로 짜고 달마다 보고합니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://luwiz.co.kr/solution/management-accounting.html">
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/inquiry.js" defer></script>
+<link rel="alternate" type="application/rss+xml" title="루위즈 글" href="/blog/feed.xml">
+<script type="application/ld+json">{"@type": "WebSite", "name": "주식회사 루위즈", "url": "https://luwiz.co.kr/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "주식회사 루위즈"}, "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "결산은 우리 재무팀이 하는데 관리회계만 맡길 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 쓰시던 장부에서 분개장을 뽑아 올려 주시면 그 숫자로 사업부별 손익과 보고서를 짭니다."}}, {"@type": "Question", "name": "예산이 없어도 시작할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 실적을 사업부별로 나눠 보는 것부터 시작하고, 예산은 그 숫자를 바탕으로 같이 짭니다."}}, {"@type": "Question", "name": "자료는 어디에 보관되나요?", "acceptedAnswer": {"@type": "Answer", "text": "AWS 서울 리전입니다. 회사마다 분리되고, 매일 백업합니다."}}], "@context": "https://schema.org"}</script>
+<script type="application/ld+json">{"@type": "Organization", "name": "주식회사 루위즈", "alternateName": ["루위즈", "Luwiz"], "url": "https://luwiz.co.kr", "logo": {"@type": "ImageObject", "url": "https://luwiz.co.kr/logo.png"}, "email": "contact@luwiz.co.kr", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact@luwiz.co.kr", "availableLanguage": ["ko"]}, "sameAs": ["https://www.linkedin.com/company/luwiz-kr/", "https://blog.naver.com/luwiz"], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="top">
+    <a class="brand" href="/"><img src="/logo.png" alt="주식회사 루위즈 로고"><span>주식회사 루위즈</span></a>
+    <nav><span class="menu"><a href="/product/">프로그램</a><span class="sub"><a href="/product/#flow">이어지는 흐름</a><a href="/product/#close">결산</a><a href="/product/#consol">연결</a><a href="/product/#tax">세금</a><a href="/product/#fpa">관리회계</a><a href="/product/#cash">자금</a><a href="/product/#contract">계약</a><a href="/product/#hr">인사</a><a href="/product/#ir">IR</a><a href="/product/#ai">AI</a><a href="/solution/self-bookkeeping.html">자체 기장</a></span></span><span class="menu"><a href="/solution/outsourced-cfo.html">외주 CFO</a><span class="sub"><a href="/solution/closing-support.html">결산 지원</a><a href="/solution/consolidation-build.html">연결재무제표</a><a href="/solution/management-accounting.html">관리회계</a><a href="/solution/investment-readiness.html">투자 유치 지원</a></span></span><a href="/blog/">글</a><a class="btn" href="mailto:contact@luwiz.co.kr">문의하기</a></nav>
+  </div>
+
+</div>
+
+<header class="band"><div class="wrap">
+  <p class="kicker">사업부, 제품이 여럿인 회사</p>
+  <h1>어디서 남고 어디서 새는지 달마다 보여 드립니다</h1>
+  <p>
+    사업부별, 제품별 손익과 예산 대비 실적을 회사 방식대로 짜고 달마다 보고합니다.<br>
+    <b>보고 숫자가 결산과 같은 장부에서 나옵니다.</b>
+  </p>
+</div></header>
+
+<div class="wrap">
+
+  <section>
+    <h2>이런 일 있으시죠</h2>
+    <div class="cards">
+      <div>
+        <b>사업부별 이익을 바로 못 봄</b>
+        <p>회사 전체 손익은 나오는데 사업부나 제품별로는 따로 엑셀을 짜야 합니다.</p>
+      </div>
+      <div>
+        <b>공통비를 어떻게 나눴는지 매번 설명함</b>
+        <p>임차료와 공통 인건비를 나눈 기준이 달마다 조금씩 달라, 지난달과 견주기 어렵습니다.</p>
+      </div>
+      <div>
+        <b>예산은 연초에 짜고 다시 안 봄</b>
+        <p>실적을 예산 옆에 놓으려면 계정을 다시 맞춰야 해서 분기에 한 번도 못 봅니다.</p>
+      </div>
+      <div>
+        <b>대표 보고 자료를 매달 다시 만듦</b>
+        <p>양식은 같은데 숫자는 매달 손으로 옮깁니다. 옮기다 틀린 곳을 찾는 데 시간이 더 듭니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>어떻게 하나</h2>
+    <ol class="steps">
+      <li><b>무엇으로 나눠 볼지 같이 정합니다</b> <span>사업부, 제품, 채널, 거래처 가운데 대표가 보고 싶은 단위를 정합니다.</span></li>
+      <li><b>공통비 나누는 기준을 정해 둡니다</b> <span>한 번 정한 기준이 달마다 그대로 적용됩니다. 기준을 바꾸면 바꾼 자국이 남습니다.</span></li>
+      <li><b>예산을 담고 실적과 견줍니다</b> <span>달마다 예산 대비 실적이 나오고, 차이가 큰 곳은 어느 거래에서 났는지 내려가 봅니다.</span></li>
+      <li><b>달마다 같은 양식으로 보고합니다</b> <span>대표 보고서와 이사회 자료가 결산 숫자에서 바로 만들어집니다.</span></li>
+      <li><b>결정할 일을 숫자로 같이 따져 봅니다</b> <span>가격, 채용, 신사업을 정하실 때 손익과 현금에 어떤 영향이 있는지 계산해 드립니다.</span></li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>회사와 이렇게 나눕니다</h2>
+    <div class="split">
+      <div>
+        <b>회사가</b>
+        <ul>
+          <li>무엇을 볼지 정하기</li>
+          <li>판단과 결정</li>
+        </ul>
+      </div>
+      <div>
+        <b>루위즈가</b>
+        <ul>
+          <li>보고 틀 짜기</li>
+          <li>공통비 배분</li>
+          <li>예산 대비 실적</li>
+          <li>달마다 보고서와 차이 설명</li>
+        </ul>
+      </div>
+    </div>
+    <p>결산을 회사 재무팀이 하셔도 됩니다. 분개장을 올려 주시면 그 숫자로 짭니다.</p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>같이 나오는 것</h2>
+    <div class="two">
+      <a href="/product/management-accounting.html">관리회계</a>
+      <a href="/product/month-end-close.html">월 마감</a>
+      <a href="/product/cash-flow-statement.html">현금흐름표</a>
+      <a href="/product/daily-cash-report.html">자금일보</a>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>결산은 우리 재무팀이 하는데 관리회계만 맡길 수 있나요?</summary>
+        <p>네. 쓰시던 장부에서 분개장을 뽑아 올려 주시면 그 숫자로 사업부별 손익과 보고서를 짭니다.</p>
+      </details>
+      <details>
+        <summary>예산이 없어도 시작할 수 있나요?</summary>
+        <p>네. 실적을 사업부별로 나눠 보는 것부터 시작하고, 예산은 그 숫자를 바탕으로 같이 짭니다.</p>
+      </details>
+      <details>
+        <summary>자료는 어디에 보관되나요?</summary>
+        <p>AWS 서울 리전입니다. 회사마다 분리되고, 매일 백업합니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="cta">
+    <a class="btn-main" href="mailto:contact@luwiz.co.kr">문의하기</a>
+    <a class="mail" href="mailto:contact@luwiz.co.kr">contact@luwiz.co.kr</a>
+  </section>
+
+  <hr>
+
+  <footer>
+    <strong>주식회사 루위즈</strong><br>
+    사업자등록번호 333-87-04299<br>
+    <a href="/about/">회사 소개</a><br><a href="/notice/">공고</a><br><a href="/privacy/">개인정보 처리방침</a>
+  </footer>
+
+</div>
+
+</body>
+</html>

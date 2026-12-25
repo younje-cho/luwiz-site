@@ -75,7 +75,7 @@ CSS = """<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pr
 <link rel="stylesheet" href="/style.css">
 <script src="/inquiry.js" defer></script>"""
 
-TOP = """<div class="top"><a class="brand" href="/"><img src="/logo.png" alt="주식회사 루위즈 로고"><span>주식회사 루위즈</span></a><nav><span class="menu"><a href="/product/">제품</a><span class="sub"><a href="/product/#flow">이어지는 흐름</a><a href="/product/#close">결산</a><a href="/product/#consol">연결</a><a href="/product/#tax">세금</a><a href="/product/#fpa">관리회계</a><a href="/product/#cash">자금</a><a href="/product/#contract">계약</a><a href="/product/#hr">인사</a><a href="/product/#ir">IR</a><a href="/product/#ai">AI</a></span></span><span class="menu"><a href="/#doors">솔루션</a><span class="sub"><a href="/solution/self-bookkeeping.html">자체 기장</a><a href="/solution/consolidation-build.html">연결재무제표 구축</a></span></span><a href="/blog/">글</a><a class="btn" href="mailto:contact@luwiz.co.kr">문의하기</a></nav></div>"""
+TOP = """<div class="top"><a class="brand" href="/"><img src="/logo.png" alt="주식회사 루위즈 로고"><span>주식회사 루위즈</span></a><nav><span class="menu"><a href="/product/">프로그램</a><span class="sub"><a href="/product/#flow">이어지는 흐름</a><a href="/product/#close">결산</a><a href="/product/#consol">연결</a><a href="/product/#tax">세금</a><a href="/product/#fpa">관리회계</a><a href="/product/#cash">자금</a><a href="/product/#contract">계약</a><a href="/product/#hr">인사</a><a href="/product/#ir">IR</a><a href="/product/#ai">AI</a><a href="/solution/self-bookkeeping.html">자체 기장</a></span></span><span class="menu"><a href="/solution/outsourced-cfo.html">외주 CFO</a><span class="sub"><a href="/solution/closing-support.html">결산 지원</a><a href="/solution/consolidation-build.html">연결재무제표</a><a href="/solution/management-accounting.html">관리회계</a><a href="/solution/investment-readiness.html">투자 유치 지원</a></span></span><a href="/blog/">글</a><a class="btn" href="mailto:contact@luwiz.co.kr">문의하기</a></nav></div>"""
 FOOTER = """<hr>
   <footer><strong>주식회사 루위즈</strong><br>사업자등록번호 333-87-04299<br><a href="/about/">회사 소개</a><br><a href="/notice/">공고</a><br><a href="/privacy/">개인정보 처리방침</a></footer>"""
 
@@ -351,8 +351,8 @@ def llms(posts, pages):
         return f"## {name}\n" + "\n".join(f"- [{t}]({u}): {d}" if d else f"- [{t}]({u})" for t, u, d in rows) + "\n"
     home_ = next(p for p in pages if p[0] == "index.html")
     body = f"# 주식회사 루위즈\n\n> {home_[2]}\n\n"
-    body += sec("솔루션", [(t, u, d) for r, t, d, u in pages if r.startswith("solution/")]) + "\n"
-    body += sec("제품", [(t, u, d) for r, t, d, u in pages if r.startswith("product/")]) + "\n"
+    body += sec("외주 CFO 서비스", [(t, u, d) for r, t, d, u in pages if r.startswith("solution/")]) + "\n"
+    body += sec("프로그램", [(t, u, d) for r, t, d, u in pages if r.startswith("product/")]) + "\n"
     body += sec("글", [(t, f"{SITE}/blog/{s}.html", "") for t, s, d, c in sorted(posts, key=lambda p: p[2], reverse=True)]) + "\n"
     body += "## 연락\n- contact@luwiz.co.kr\n"
     io.open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8", newline="\n").write(body)
