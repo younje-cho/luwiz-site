@@ -57,6 +57,7 @@ SLUG = {
     "32 RCPS를 받았는데 왜 자본잠식인가": "rcps-capital-impairment",
     "33 통장의 30억 원이 다 회사 몫은 아니다": "assets-liabilities-equity",
     "34 수익이 났다는 말은 무슨 뜻인가": "revenue-vs-profit",
+    "35 재무제표 세 장은 서로 다른 것을 묻는다": "three-financial-statements",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
