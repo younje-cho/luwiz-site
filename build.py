@@ -58,6 +58,7 @@ SLUG = {
     "33 통장의 30억 원이 다 회사 몫은 아니다": "assets-liabilities-equity",
     "34 수익이 났다는 말은 무슨 뜻인가": "revenue-vs-profit",
     "35 재무제표 세 장은 서로 다른 것을 묻는다": "three-financial-statements",
+    "36 10월에 빠져나간 카드값은 몇 월 비용인가": "cash-vs-accrual",
 }
 
 # 글 목록의 갈래 - 네이버 블로그 카테고리와 같은 이름 · 같은 차례
